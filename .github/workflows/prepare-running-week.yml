@@ -1,0 +1,22 @@
+name: Prepare two approved running week carousels
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pr-pacer-buffer-refill
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Verify existing scheduling safeguards
+        run: node --test refill.test.mjs
+      - name: Prepare only the two approved TikTok drafts
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: node prepare-running-week.mjs
