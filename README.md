@@ -21,3 +21,7 @@ The owner-facing local receipt lives outside this public repository. This hosted
 - `node --test refill.test.mjs`: synthetic safeguards only.
 - `BUFFER_API_KEY=... node refill.mjs`: authenticated read-only verification; keep secrets out of shell history and logs.
 - `BUFFER_API_KEY=... node refill.mjs --apply`: schedule matching approved existing drafts into available free queue slots, then read back exact dates, captions and media order.
+
+## Approved extension on November 29, 2026
+
+The owner approved two additional carousels: the seven-slide 3/4/5/6-day running split and six-slide seven-day-running post. Instagram is scheduled in Metricool on January 18 and19 at 10 AM Chicago. Their two TikTok drafts were created, read back and pinned in plan.json for those dates at 6 PM Chicago. They are handled by the same free hosted refill. The current plan has 72 entries (61 TikTok and11 Instagram); other Instagram dates are owned by Metricool. The final planned publication is January19, with delivery monitoring through January21. All16 scheduling safeguard tests pass. One-time preparation scripts were removed after verified draft creation.
