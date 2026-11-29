@@ -98,7 +98,13 @@ async function main(){
  const missingPreparation=plan.posts.filter(row=>!all.some(p=>p.channelId===row.channelId&&normalize(p.text)===normalize(row.caption))).map(r=>r.key);
  const changedPreparation=plan.posts.filter(row=>{const p=all.find(p=>p.channelId===row.channelId&&normalize(p.text)===normalize(row.caption));return p&&((row.postId&&p.id!==row.postId)||p.assets.length!==row.slideCount||(row.expectedSources&&JSON.stringify(p.assets.map(a=>a.source))!==JSON.stringify(row.expectedSources)));}).map(r=>r.key);
  errors.push(...missingPreparation.map(k=>`${k}: approved draft is missing`),...changedPreparation.map(k=>`${k}: approved draft identity or ordered images changed`));
- console.log(JSON.stringify({mode:apply?'apply':'read-only',existing:all.length,missingPreparation,relocatedMedia,unverifiedMedia,availableActions:actions.map(a=>({key:a.row.key,dueAt:a.row.dueAt})),attention:errors},null,2));
+ const channelHealth=channels.filter(c=>channelIds.includes(c.id)).map(c=>({
+  ...c,
+  counts:all.filter(p=>p.channelId===c.id).reduce((counts,p)=>({...counts,[p.status]:(counts[p.status]||0)+1}),{}),
+  upcoming:all.filter(p=>p.channelId===c.id&&['scheduled','sending'].includes(p.status)).sort((a,b)=>instant(a.dueAt)-instant(b.dueAt)).map(p=>({id:p.id,status:p.status,dueAt:p.dueAt})),
+  latestSent:all.filter(p=>p.channelId===c.id&&p.status==='sent').sort((a,b)=>instant(b.dueAt)-instant(a.dueAt)).slice(0,3).map(p=>({id:p.id,dueAt:p.dueAt,hook:p.text.split('\n')[0]}))
+ }));
+ console.log(JSON.stringify({mode:apply?'apply':'read-only',existing:all.length,channelHealth,missingPreparation,relocatedMedia,unverifiedMedia,availableActions:actions.map(a=>({key:a.row.key,dueAt:a.row.dueAt})),attention:errors},null,2));
  for(const {row,post} of actions){
   if(!apply)continue;
   const metadata=post.channelService==='instagram'?{instagram:{type:'post',shouldShareToFeed:true,isAiGenerated:post.metadata.isAiGenerated}}:{tiktok:{title:post.metadata.title,isAiGenerated:post.metadata.isAiGenerated}};
