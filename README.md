@@ -29,3 +29,7 @@ The owner approved two additional carousels: the seven-slide 3/4/5/6-day running
 ## December 8 video schedule
 
 The active plan includes 24 noon Central TikTok videos from December 10 through January 18. Each pairs with a separate 6 p.m. slideshow. The daily slideshow campaign ends January 19. The worker reads both formats from plan.json, fills up to ten free slots in chronological order, and preserves the media type and AI disclosure. The recurring job runs at 01:17, 13:17 and 19:17 UTC. In this winter campaign those times correspond to 7:17 p.m., 7:17 a.m. and 1:17 p.m. Central. The one-time preparation verified 24 video drafts. The queue ordering run verified four video promotions in Buffer, retaining the displaced carousels' IDs, media and planned times.
+
+## January extension
+
+Six additional TikTok-only videos at noon are paired with five-slide carousels on TikTok and Instagram at 6 p.m. Central on January 20, 22, 24, 26, 28 and 30, 2027. All previous post IDs and dates are preserved. The hosted job continues three times a day, with final delivery monitoring through February 1.

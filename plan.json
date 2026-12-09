@@ -1,7 +1,7 @@
 {
   "accountEmailHash": "89028f0a3a6f731275001a5fb5424756ea265ccb680d0e05ed4b93b1c4006c34",
   "timezone": "America/Chicago",
-  "stopAfter": "2027-01-22T00:00:00-06:00",
+  "stopAfter": "2027-02-02T00:00:00-06:00",
   "posts": [
     {
       "key": "month01-tiktok-11",
@@ -1957,6 +1957,378 @@
         "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/853f8247c95d9e8671a7e5695b084aedec997630/media/paired-videos/2027-01-18.mp4"
       ],
       "postId": "6b18dbd86c8b830c75fbd92b"
+    },
+    {
+      "key": "jan-extension-tiktok-video-2027-01-20",
+      "channelId": "6aef8435e29c69a17198fa66",
+      "dueAt": "2027-01-20T12:00:00-06:00",
+      "caption": "Missed your last 20-miler. Run it during taper?\n\nIf the rest of the block went to plan and life cost you one run, keep your planned shorter run. Pain or illness changes the decision.\n\nWould you squeeze it in or let it go?\n\nSource: Smyth & Lawlor, 2021.\nDownload PR Pacer at prpacer.com.\n\n#PRPacer #MarathonTraining #MarathonTaper #LongRun #RunnerTok",
+      "slideCount": 1,
+      "title": "Missed your last 20-miler. Run it during taper?",
+      "isAiGenerated": true,
+      "expectedSources": [
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-20/video.mp4"
+      ],
+      "mediaType": "video",
+      "postId": "6b18edc7e1411cd0877fc105"
+    },
+    {
+      "key": "jan-extension-tiktok-slides-2027-01-20",
+      "channelId": "6aef8435e29c69a17198fa66",
+      "dueAt": "2027-01-20T18:00:00-06:00",
+      "caption": "Missed your last 20-miler. Run it during taper?\n\nA Sunday long run three weeks before race day leaves 21 days to recover. Now you have 14 days. Same 20 miles, seven fewer recovery days.\n\nWould you squeeze it in or let it go?\n\nSource: Smyth & Lawlor, 2021.\nDownload PR Pacer at prpacer.com.\n\n#PRPacer #MarathonTraining #MarathonTaper #LongRun #RunnerTok",
+      "slideCount": 5,
+      "title": "Missed your last 20-miler. Run it during taper?",
+      "isAiGenerated": true,
+      "expectedSources": [
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-20/slide-1.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-20/slide-2.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-20/slide-3.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-20/slide-4.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-20/slide-5.jpg"
+      ],
+      "altText": [
+        "Missed your last 20-miler. Run it during taper?",
+        "21 days out. A Sunday long run three weeks before race day leaves 21 days to recover.",
+        "Move it one Sunday. Now you have 14 days. Same 20 miles, seven fewer recovery days.",
+        "Keep the taper. If the rest of the block went to plan and life cost you one run, keep your planned shorter run. Pain or illness changes the decision.",
+        "Download PR Pacer. App Store, Google Play and prpacer.com."
+      ],
+      "postId": "6b18edc86c8b830c75037737"
+    },
+    {
+      "key": "jan-extension-instagram-slides-2027-01-20",
+      "channelId": "6aef80afe29c69a17198c0ff",
+      "dueAt": "2027-01-20T18:00:00-06:00",
+      "caption": "Missed your last 20-miler. Run it during taper?\n\nA Sunday long run three weeks before race day leaves 21 days to recover. Now you have 14 days. Same 20 miles, seven fewer recovery days.\n\nWould you squeeze it in or let it go?\n\nSource: Smyth & Lawlor, 2021.\nDownload PR Pacer at prpacer.com.\n\n#PRPacer #MarathonTraining #MarathonTaper #LongRun #RunnersOfInstagram",
+      "slideCount": 5,
+      "title": "Missed your last 20-miler. Run it during taper?",
+      "isAiGenerated": true,
+      "expectedSources": [
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-20/slide-1.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-20/slide-2.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-20/slide-3.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-20/slide-4.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-20/slide-5.jpg"
+      ],
+      "altText": [
+        "Missed your last 20-miler. Run it during taper?",
+        "21 days out. A Sunday long run three weeks before race day leaves 21 days to recover.",
+        "Move it one Sunday. Now you have 14 days. Same 20 miles, seven fewer recovery days.",
+        "Keep the taper. If the rest of the block went to plan and life cost you one run, keep your planned shorter run. Pain or illness changes the decision.",
+        "Download PR Pacer. App Store, Google Play and prpacer.com."
+      ],
+      "postId": "6b18edc9ee4647a4ea61ed1a"
+    },
+    {
+      "key": "jan-extension-tiktok-video-2027-01-22",
+      "channelId": "6aef8435e29c69a17198fa66",
+      "dueAt": "2027-01-22T12:00:00-06:00",
+      "caption": "Stuck at a 21-minute 5K. Easy day or more intervals?\n\nChange one thing. Repeat the same 5K course in similar conditions after a training block. Compare splits and effort.\n\nWhat does your three-day week actually look like?\n\nSource: Training example • 21:00 = 4:12/km.\nDownload PR Pacer at prpacer.com.\n\n#PRPacer #5KTraining #RunningWorkout #Sub21 #RunnerTok",
+      "slideCount": 1,
+      "title": "Stuck at a 21-minute 5K. Easy day or more intervals?",
+      "isAiGenerated": true,
+      "expectedSources": [
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-22/video.mp4"
+      ],
+      "mediaType": "video",
+      "postId": "6b18edca6c8b830c75037763"
+    },
+    {
+      "key": "jan-extension-tiktok-slides-2027-01-22",
+      "channelId": "6aef8435e29c69a17198fa66",
+      "dueAt": "2027-01-22T18:00:00-06:00",
+      "caption": "Stuck at a 21-minute 5K. Easy day or more intervals?\n\nTuesday intervals. Thursday tempo. Sunday easy. Two of your three runs already ask for a hard effort. If you recover well, start with 15–20 conversational minutes. Keep the other runs familiar.\n\nWhat does your three-day week actually look like?\n\nSource: Training example • 21:00 = 4:12/km.\nDownload PR Pacer at prpacer.com.\n\n#PRPacer #5KTraining #RunningWorkout #Sub21 #RunnerTok",
+      "slideCount": 5,
+      "title": "Stuck at a 21-minute 5K. Easy day or more intervals?",
+      "isAiGenerated": true,
+      "expectedSources": [
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-22/slide-1.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-22/slide-2.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-22/slide-3.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-22/slide-4.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-22/slide-5.jpg"
+      ],
+      "altText": [
+        "Stuck at a 21-minute 5K. Easy day or more intervals?",
+        "Count the hard days. Tuesday intervals. Thursday tempo. Sunday easy. Two of your three runs already ask for a hard effort.",
+        "Try a short fourth day. If you recover well, start with 15–20 conversational minutes. Keep the other runs familiar.",
+        "Give it a fair test. Change one thing. Repeat the same 5K course in similar conditions after a training block. Compare splits and effort.",
+        "Download PR Pacer. App Store, Google Play and prpacer.com."
+      ],
+      "postId": "6b18edcbee4647a4ea61ed65"
+    },
+    {
+      "key": "jan-extension-instagram-slides-2027-01-22",
+      "channelId": "6aef80afe29c69a17198c0ff",
+      "dueAt": "2027-01-22T18:00:00-06:00",
+      "caption": "Stuck at a 21-minute 5K. Easy day or more intervals?\n\nTuesday intervals. Thursday tempo. Sunday easy. Two of your three runs already ask for a hard effort. If you recover well, start with 15–20 conversational minutes. Keep the other runs familiar.\n\nWhat does your three-day week actually look like?\n\nSource: Training example • 21:00 = 4:12/km.\nDownload PR Pacer at prpacer.com.\n\n#PRPacer #5KTraining #RunningWorkout #Sub21 #RunnersOfInstagram",
+      "slideCount": 5,
+      "title": "Stuck at a 21-minute 5K. Easy day or more intervals?",
+      "isAiGenerated": true,
+      "expectedSources": [
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-22/slide-1.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-22/slide-2.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-22/slide-3.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-22/slide-4.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-22/slide-5.jpg"
+      ],
+      "altText": [
+        "Stuck at a 21-minute 5K. Easy day or more intervals?",
+        "Count the hard days. Tuesday intervals. Thursday tempo. Sunday easy. Two of your three runs already ask for a hard effort.",
+        "Try a short fourth day. If you recover well, start with 15–20 conversational minutes. Keep the other runs familiar.",
+        "Give it a fair test. Change one thing. Repeat the same 5K course in similar conditions after a training block. Compare splits and effort.",
+        "Download PR Pacer. App Store, Google Play and prpacer.com."
+      ],
+      "postId": "6b18edcb6c8b830c750377a6"
+    },
+    {
+      "key": "jan-extension-tiktok-video-2027-01-24",
+      "channelId": "6aef8435e29c69a17198fa66",
+      "dueAt": "2027-01-24T12:00:00-06:00",
+      "caption": "Do you need a gel for a 20-minute 5K?\n\nFor the short 5K, stick with your familiar pre-race routine. Use a longer training run to practice taking gels.\n\nWhat’s the shortest race you’ve ever taken a gel in?\n\nSource: Australian Institute of Sport • Sports gels.\nDownload PR Pacer at prpacer.com.\n\n#PRPacer #5KRace #RaceFuel #RunningNutrition #RunnerTok",
+      "slideCount": 1,
+      "title": "Do you need a gel for a 20-minute 5K?",
+      "isAiGenerated": true,
+      "expectedSources": [
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-24/video.mp4"
+      ],
+      "mediaType": "video",
+      "postId": "6b18edccee4647a4ea61edd0"
+    },
+    {
+      "key": "jan-extension-tiktok-slides-2027-01-24",
+      "channelId": "6aef8435e29c69a17198fa66",
+      "dueAt": "2027-01-24T18:00:00-06:00",
+      "caption": "Do you need a gel for a 20-minute 5K?\n\nFor most runners who start fed, a 20-minute race is short enough to skip midrace carbs. At sustained high intensity, small amounts of carbohydrate may help. Race duration changes the question.\n\nWhat’s the shortest race you’ve ever taken a gel in?\n\nSource: Australian Institute of Sport • Sports gels.\nDownload PR Pacer at prpacer.com.\n\n#PRPacer #5KRace #RaceFuel #RunningNutrition #RunnerTok",
+      "slideCount": 5,
+      "title": "Do you need a gel for a 20-minute 5K?",
+      "isAiGenerated": true,
+      "expectedSources": [
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-24/slide-1.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-24/slide-2.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-24/slide-3.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-24/slide-4.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-24/slide-5.jpg"
+      ],
+      "altText": [
+        "Do you need a gel for a 20-minute 5K?",
+        "20 minutes. For most runners who start fed, a 20-minute race is short enough to skip midrace carbs.",
+        "45–75 minutes. At sustained high intensity, small amounts of carbohydrate may help. Race duration changes the question.",
+        "Race-morning decision. For the short 5K, stick with your familiar pre-race routine. Use a longer training run to practice taking gels.",
+        "Download PR Pacer. App Store, Google Play and prpacer.com."
+      ],
+      "postId": "6b18edce6c8b830c75037800"
+    },
+    {
+      "key": "jan-extension-instagram-slides-2027-01-24",
+      "channelId": "6aef80afe29c69a17198c0ff",
+      "dueAt": "2027-01-24T18:00:00-06:00",
+      "caption": "Do you need a gel for a 20-minute 5K?\n\nFor most runners who start fed, a 20-minute race is short enough to skip midrace carbs. At sustained high intensity, small amounts of carbohydrate may help. Race duration changes the question.\n\nWhat’s the shortest race you’ve ever taken a gel in?\n\nSource: Australian Institute of Sport • Sports gels.\nDownload PR Pacer at prpacer.com.\n\n#PRPacer #5KRace #RaceFuel #RunningNutrition #RunnersOfInstagram",
+      "slideCount": 5,
+      "title": "Do you need a gel for a 20-minute 5K?",
+      "isAiGenerated": true,
+      "expectedSources": [
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-24/slide-1.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-24/slide-2.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-24/slide-3.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-24/slide-4.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-24/slide-5.jpg"
+      ],
+      "altText": [
+        "Do you need a gel for a 20-minute 5K?",
+        "20 minutes. For most runners who start fed, a 20-minute race is short enough to skip midrace carbs.",
+        "45–75 minutes. At sustained high intensity, small amounts of carbohydrate may help. Race duration changes the question.",
+        "Race-morning decision. For the short 5K, stick with your familiar pre-race routine. Use a longer training run to practice taking gels.",
+        "Download PR Pacer. App Store, Google Play and prpacer.com."
+      ],
+      "postId": "6b18edce6c8b830c75037821"
+    },
+    {
+      "key": "jan-extension-tiktok-video-2027-01-26",
+      "channelId": "6aef8435e29c69a17198fa66",
+      "dueAt": "2027-01-26T12:00:00-06:00",
+      "caption": "Should you take your gel before the water stop?\n\nOn a long run, try opening the packet while moving and drinking the amount on its directions. Learn what works at race pace.\n\nDo you carry a bottle or plan around the tables?\n\nSource: Australian Institute of Sport • Sports gels.\nDownload PR Pacer at prpacer.com.\n\n#PRPacer #MarathonFuel #AidStation #RunningGels #RunnerTok",
+      "slideCount": 1,
+      "title": "Should you take your gel before the water stop?",
+      "isAiGenerated": true,
+      "expectedSources": [
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-26/video.mp4"
+      ],
+      "mediaType": "video",
+      "postId": "6b18edcfee4647a4ea61ee6c"
+    },
+    {
+      "key": "jan-extension-tiktok-slides-2027-01-26",
+      "channelId": "6aef8435e29c69a17198fa66",
+      "dueAt": "2027-01-26T18:00:00-06:00",
+      "caption": "Should you take your gel before the water stop?\n\nMany concentrated gels are meant to be taken with water. Some isotonic gels can be taken on their own. If yours calls for water, have it ready on the approach. Take it where you can actually get the water.\n\nDo you carry a bottle or plan around the tables?\n\nSource: Australian Institute of Sport • Sports gels.\nDownload PR Pacer at prpacer.com.\n\n#PRPacer #MarathonFuel #AidStation #RunningGels #RunnerTok",
+      "slideCount": 5,
+      "title": "Should you take your gel before the water stop?",
+      "isAiGenerated": true,
+      "expectedSources": [
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-26/slide-1.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-26/slide-2.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-26/slide-3.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-26/slide-4.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-26/slide-5.jpg"
+      ],
+      "altText": [
+        "Should you take your gel before the water stop?",
+        "Check the packet. Many concentrated gels are meant to be taken with water. Some isotonic gels can be taken on their own.",
+        "Find the water table. If yours calls for water, have it ready on the approach. Take it where you can actually get the water.",
+        "Rehearse the handoff. On a long run, try opening the packet while moving and drinking the amount on its directions. Learn what works at race pace.",
+        "Download PR Pacer. App Store, Google Play and prpacer.com."
+      ],
+      "postId": "6b18edd103621d507171e275"
+    },
+    {
+      "key": "jan-extension-instagram-slides-2027-01-26",
+      "channelId": "6aef80afe29c69a17198c0ff",
+      "dueAt": "2027-01-26T18:00:00-06:00",
+      "caption": "Should you take your gel before the water stop?\n\nMany concentrated gels are meant to be taken with water. Some isotonic gels can be taken on their own. If yours calls for water, have it ready on the approach. Take it where you can actually get the water.\n\nDo you carry a bottle or plan around the tables?\n\nSource: Australian Institute of Sport • Sports gels.\nDownload PR Pacer at prpacer.com.\n\n#PRPacer #MarathonFuel #AidStation #RunningGels #RunnersOfInstagram",
+      "slideCount": 5,
+      "title": "Should you take your gel before the water stop?",
+      "isAiGenerated": true,
+      "expectedSources": [
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-26/slide-1.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-26/slide-2.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-26/slide-3.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-26/slide-4.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-26/slide-5.jpg"
+      ],
+      "altText": [
+        "Should you take your gel before the water stop?",
+        "Check the packet. Many concentrated gels are meant to be taken with water. Some isotonic gels can be taken on their own.",
+        "Find the water table. If yours calls for water, have it ready on the approach. Take it where you can actually get the water.",
+        "Rehearse the handoff. On a long run, try opening the packet while moving and drinking the amount on its directions. Learn what works at race pace.",
+        "Download PR Pacer. App Store, Google Play and prpacer.com."
+      ],
+      "postId": "6b18edd19deff8d778f125b5"
+    },
+    {
+      "key": "jan-extension-tiktok-video-2027-01-28",
+      "channelId": "6aef8435e29c69a17198fa66",
+      "dueAt": "2027-01-28T12:00:00-06:00",
+      "caption": "How much caffeine is in two race gels?\n\nSeparate regular and caffeinated packets in your belt. Use the combination you’ve already tolerated in training.\n\nCould you tell your regular and caffeinated gels apart in your belt?\n\nSource: Maurten • Gel 100 Caf 100 product label.\nDownload PR Pacer at prpacer.com.\n\n#PRPacer #CaffeinatedGels #MarathonNutrition #RaceFuel #RunnerTok",
+      "slideCount": 1,
+      "title": "How much caffeine is in two race gels?",
+      "isAiGenerated": true,
+      "expectedSources": [
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-28/video.mp4"
+      ],
+      "mediaType": "video",
+      "postId": "6b18edd26c8b830c75037a7a"
+    },
+    {
+      "key": "jan-extension-tiktok-slides-2027-01-28",
+      "channelId": "6aef8435e29c69a17198fa66",
+      "dueAt": "2027-01-28T18:00:00-06:00",
+      "caption": "How much caffeine is in two race gels?\n\nMaurten Gel 100 Caf 100 contains 100 mg caffeine and 25 g carbohydrate. Other gels have different amounts. That’s the caffeine from these gels alone. Coffee or a caffeinated drink adds to the total.\n\nCould you tell your regular and caffeinated gels apart in your belt?\n\nSource: Maurten • Gel 100 Caf 100 product label.\nDownload PR Pacer at prpacer.com.\n\n#PRPacer #CaffeinatedGels #MarathonNutrition #RaceFuel #RunnerTok",
+      "slideCount": 5,
+      "title": "How much caffeine is in two race gels?",
+      "isAiGenerated": true,
+      "expectedSources": [
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-28/slide-1.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-28/slide-2.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-28/slide-3.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-28/slide-4.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-28/slide-5.jpg"
+      ],
+      "altText": [
+        "How much caffeine is in two race gels?",
+        "100 mg per packet. Maurten Gel 100 Caf 100 contains 100 mg caffeine and 25 g carbohydrate. Other gels have different amounts.",
+        "Two packs = 200 mg. That’s the caffeine from these gels alone. Coffee or a caffeinated drink adds to the total.",
+        "Sort them before the start. Separate regular and caffeinated packets in your belt. Use the combination you’ve already tolerated in training.",
+        "Download PR Pacer. App Store, Google Play and prpacer.com."
+      ],
+      "postId": "6b18edd39deff8d778f126f9"
+    },
+    {
+      "key": "jan-extension-instagram-slides-2027-01-28",
+      "channelId": "6aef80afe29c69a17198c0ff",
+      "dueAt": "2027-01-28T18:00:00-06:00",
+      "caption": "How much caffeine is in two race gels?\n\nMaurten Gel 100 Caf 100 contains 100 mg caffeine and 25 g carbohydrate. Other gels have different amounts. That’s the caffeine from these gels alone. Coffee or a caffeinated drink adds to the total.\n\nCould you tell your regular and caffeinated gels apart in your belt?\n\nSource: Maurten • Gel 100 Caf 100 product label.\nDownload PR Pacer at prpacer.com.\n\n#PRPacer #CaffeinatedGels #MarathonNutrition #RaceFuel #RunnersOfInstagram",
+      "slideCount": 5,
+      "title": "How much caffeine is in two race gels?",
+      "isAiGenerated": true,
+      "expectedSources": [
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-28/slide-1.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-28/slide-2.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-28/slide-3.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-28/slide-4.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-28/slide-5.jpg"
+      ],
+      "altText": [
+        "How much caffeine is in two race gels?",
+        "100 mg per packet. Maurten Gel 100 Caf 100 contains 100 mg caffeine and 25 g carbohydrate. Other gels have different amounts.",
+        "Two packs = 200 mg. That’s the caffeine from these gels alone. Coffee or a caffeinated drink adds to the total.",
+        "Sort them before the start. Separate regular and caffeinated packets in your belt. Use the combination you’ve already tolerated in training.",
+        "Download PR Pacer. App Store, Google Play and prpacer.com."
+      ],
+      "postId": "6b18edd4ee4647a4ea61ef37"
+    },
+    {
+      "key": "jan-extension-tiktok-video-2027-01-30",
+      "channelId": "6aef8435e29c69a17198fa66",
+      "dueAt": "2027-01-30T12:00:00-06:00",
+      "caption": "The race hands out a different gel. Take it?\n\nIf the offered gel disagrees with you or you can’t test it, carry your familiar fuel. Check where you can refill water.\n\nHave you ever regretted taking the free gel?\n\nSource: Australian Institute of Sport • Sports gels.\nDownload PR Pacer at prpacer.com.\n\n#PRPacer #MarathonTips #RaceDayFuel #LongRun #RunnerTok",
+      "slideCount": 1,
+      "title": "The race hands out a different gel. Take it?",
+      "isAiGenerated": true,
+      "expectedSources": [
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-30/video.mp4"
+      ],
+      "mediaType": "video",
+      "postId": "6b18edd494ff62185646f4e2"
+    },
+    {
+      "key": "jan-extension-tiktok-slides-2027-01-30",
+      "channelId": "6aef8435e29c69a17198fa66",
+      "dueAt": "2027-01-30T18:00:00-06:00",
+      "caption": "The race hands out a different gel. Take it?\n\nFind the exact gel, flavor and aid-station mile. A sponsor logo alone doesn’t tell you what you’ll get. Take it on a long run with your usual water routine. Check how it opens, tastes and sits once you’re moving.\n\nHave you ever regretted taking the free gel?\n\nSource: Australian Institute of Sport • Sports gels.\nDownload PR Pacer at prpacer.com.\n\n#PRPacer #MarathonTips #RaceDayFuel #LongRun #RunnerTok",
+      "slideCount": 5,
+      "title": "The race hands out a different gel. Take it?",
+      "isAiGenerated": true,
+      "expectedSources": [
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-30/slide-1.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-30/slide-2.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-30/slide-3.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-30/slide-4.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-30/slide-5.jpg"
+      ],
+      "altText": [
+        "The race hands out a different gel. Take it?",
+        "Read the race guide. Find the exact gel, flavor and aid-station mile. A sponsor logo alone doesn’t tell you what you’ll get.",
+        "Try the actual packet. Take it on a long run with your usual water routine. Check how it opens, tastes and sits once you’re moving.",
+        "Pick a backup. If the offered gel disagrees with you or you can’t test it, carry your familiar fuel. Check where you can refill water.",
+        "Download PR Pacer. App Store, Google Play and prpacer.com."
+      ],
+      "postId": "6b18edd603621d507171e390"
+    },
+    {
+      "key": "jan-extension-instagram-slides-2027-01-30",
+      "channelId": "6aef80afe29c69a17198c0ff",
+      "dueAt": "2027-01-30T18:00:00-06:00",
+      "caption": "The race hands out a different gel. Take it?\n\nFind the exact gel, flavor and aid-station mile. A sponsor logo alone doesn’t tell you what you’ll get. Take it on a long run with your usual water routine. Check how it opens, tastes and sits once you’re moving.\n\nHave you ever regretted taking the free gel?\n\nSource: Australian Institute of Sport • Sports gels.\nDownload PR Pacer at prpacer.com.\n\n#PRPacer #MarathonTips #RaceDayFuel #LongRun #RunnersOfInstagram",
+      "slideCount": 5,
+      "title": "The race hands out a different gel. Take it?",
+      "isAiGenerated": true,
+      "expectedSources": [
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-30/slide-1.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-30/slide-2.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-30/slide-3.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-30/slide-4.jpg",
+        "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-30/slide-5.jpg"
+      ],
+      "altText": [
+        "The race hands out a different gel. Take it?",
+        "Read the race guide. Find the exact gel, flavor and aid-station mile. A sponsor logo alone doesn’t tell you what you’ll get.",
+        "Try the actual packet. Take it on a long run with your usual water routine. Check how it opens, tastes and sits once you’re moving.",
+        "Pick a backup. If the offered gel disagrees with you or you can’t test it, carry your familiar fuel. Check where you can refill water.",
+        "Download PR Pacer. App Store, Google Play and prpacer.com."
+      ],
+      "postId": "6b18edd6e1411cd0877fc412"
     }
   ],
   "monitorStart": "2026-11-10T00:00:00-06:00"
