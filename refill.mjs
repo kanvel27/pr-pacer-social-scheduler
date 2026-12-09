@@ -15,6 +15,10 @@ export async function sameOrderedMedia(expected, actual, digest) {
  }
  return true;
 }
+export function scheduledAssets(row, post) {
+ if (row.mediaType === 'video') return [{video:{id:post.assets[0].id,metadata:{thumbnailOffset:1000}}}];
+ return post.assets.map((a,i)=>({image:{url:a.source,metadata:{altText:row.altText[i]}}}));
+}
 export function decide(rows,posts,now=Date.now()) {
  const actions=[],errors=[];
  const occupied=new Map();
@@ -107,8 +111,8 @@ async function main(){
  console.log(JSON.stringify({mode:apply?'apply':'read-only',existing:all.length,channelHealth,missingPreparation,relocatedMedia,unverifiedMedia,availableActions:actions.map(a=>({key:a.row.key,dueAt:a.row.dueAt})),attention:errors},null,2));
  for(const {row,post} of actions){
   if(!apply)continue;
-  const metadata=post.channelService==='instagram'?{instagram:{type:'post',shouldShareToFeed:true,isAiGenerated:post.metadata.isAiGenerated}}:{tiktok:{title:post.metadata.title,isAiGenerated:post.metadata.isAiGenerated}};
-  const input={id:post.id,text:post.text,assets:post.assets.map((a,i)=>({image:{url:a.source,metadata:{altText:row.altText[i]}}})),metadata,mode:'customScheduled',dueAt:row.dueAt,schedulingType:'automatic',saveToDraft:false};
+  const metadata=post.channelService==='instagram'?{instagram:{type:'post',shouldShareToFeed:true,isAiGenerated:post.metadata.isAiGenerated}}:{tiktok:{...(row.mediaType==='video'?{}:{title:post.metadata.title}),isAiGenerated:post.metadata.isAiGenerated}};
+  const input={id:post.id,text:post.text,assets:scheduledAssets(row,post),metadata,mode:'customScheduled',dueAt:row.dueAt,schedulingType:'automatic',saveToDraft:false};
   const response=await gql(`mutation($input:EditPostInput!){editPost(input:$input){... on PostActionSuccess{post{${FIELDS}}}... on MutationError{message}}}`,{input});
   const accepted=response.editPost.post;
   if(!accepted)throw Error(`${row.key}: Buffer rejected scheduling; stopped without retry.`);

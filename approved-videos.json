@@ -1,0 +1,58 @@
+[
+  {
+    "key": "paired-video-2026-12-10",
+    "channelId": "6aef8435e29c69a17198fa66",
+    "dueAt": "2026-12-10T12:00:00-06:00",
+    "caption": "Do you need 50-mile weeks to break three?\n\nFour training blocks. Where did your biggest week fall?\n\nDownload PR Pacer at prpacer.com.\n\n#PRPacer #MarathonTraining #RunningResearch #EasyMiles #RunnerTok",
+    "slideCount": 1,
+    "mediaType": "video",
+    "title": "Do you need 50-mile weeks to break three?",
+    "isAiGenerated": true,
+    "sha256": "fb2e0d4153a5e6f4ef0d18965f378ee57972299b4c20eb71208882b50f7fa369",
+    "expectedSources": [
+      "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/11d3e219f147182a703247fbe964f773ca88d522/media/paired-videos/2026-12-10.mp4"
+    ]
+  },
+  {
+    "key": "paired-video-2026-12-11",
+    "channelId": "6aef8435e29c69a17198fa66",
+    "dueAt": "2026-12-11T12:00:00-06:00",
+    "caption": "Ten miles last week. Twelve this week. Big deal?\n\n20% longer in one run. How big was your last jump?\n\nDownload PR Pacer at prpacer.com.\n\n#PRPacer #RunningInjury #LongRun #TrainingLoad #RunnerTok",
+    "slideCount": 1,
+    "mediaType": "video",
+    "title": "Ten miles last week. Twelve this week. Big deal?",
+    "isAiGenerated": true,
+    "sha256": "174d1cbc503bffc13c8ca1d32855b8abf5690e7c37f68f71f3bb3c3d64cb7abf",
+    "expectedSources": [
+      "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/11d3e219f147182a703247fbe964f773ca88d522/media/paired-videos/2026-12-11.mp4"
+    ]
+  },
+  {
+    "key": "paired-video-2026-12-12",
+    "channelId": "6aef8435e29c69a17198fa66",
+    "dueAt": "2026-12-12T12:00:00-06:00",
+    "caption": "Will cutting mileage before a marathon cost you fitness?\n\nConsistent tapers were linked to faster finishes. Which run gets shorter first?\n\nDownload PR Pacer at prpacer.com.\n\n#PRPacer #MarathonTaper #RacePreparation #RunningResearch #RunnerTok",
+    "slideCount": 1,
+    "mediaType": "video",
+    "title": "Will cutting mileage before a marathon cost you fitness?",
+    "isAiGenerated": true,
+    "sha256": "acc47d655039d02edbe1090ebe17bc00506e3a5e07dea603a680b8a8d3e905e1",
+    "expectedSources": [
+      "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/11d3e219f147182a703247fbe964f773ca88d522/media/paired-videos/2026-12-12.mp4"
+    ]
+  },
+  {
+    "key": "paired-video-2026-12-15",
+    "channelId": "6aef8435e29c69a17198fa66",
+    "dueAt": "2026-12-15T12:00:00-06:00",
+    "caption": "How much faster can strength training make a runner?\n\nThe studies give no universal seconds-per-mile gain. Compare the same 5K before and after a training block.\n\nDownload PR Pacer at prpacer.com.\n\n#PRPacer #StrengthForRunners #RunningEconomy #RunTraining #RunnerTok",
+    "slideCount": 1,
+    "mediaType": "video",
+    "title": "How much faster can strength training make a runner?",
+    "isAiGenerated": true,
+    "sha256": "ce4174b14373df2ba3c3a748cc3c132ef9ac0184038b43db216eeaa9dca971aa",
+    "expectedSources": [
+      "https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/11d3e219f147182a703247fbe964f773ca88d522/media/paired-videos/2026-12-15.mp4"
+    ]
+  }
+]
