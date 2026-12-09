@@ -4,7 +4,10 @@ on:
     branches: [main]
     paths: ['plan.json', '.github/workflows/refill.yml']
   schedule:
-    - cron: '17 1,13,19 * * *'
+    # Every 72 hours from the December 9 seed through the final February 1 check.
+    - cron: '17 13 12,15,18,21,24,27,30 12 *'
+    - cron: '17 13 2,5,8,11,14,17,20,23,26,29 1 *'
+    - cron: '17 13 1 2 *'
   workflow_dispatch:
 permissions:
   contents: read
