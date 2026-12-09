@@ -16,7 +16,7 @@ export async function sameOrderedMedia(expected, actual, digest) {
  return true;
 }
 export function scheduledAssets(row, post) {
- if (row.mediaType === 'video') return [{video:{id:post.assets[0].id,metadata:{thumbnailOffset:1000}}}];
+ if (row.mediaType === 'video') return [{video:{url:post.assets[0].source,metadata:{thumbnailOffset:1000}}}];
  return post.assets.map((a,i)=>({image:{url:a.source,metadata:{altText:row.altText[i]}}}));
 }
 export function decide(rows,posts,now=Date.now()) {

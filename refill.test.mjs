@@ -33,5 +33,5 @@ test('noon video and evening carousel take separate free slots in time order',()
  const film={...draft,id:'test-film',text:video.caption,assets:[{id:'asset-video',source:'test-url'}]};
  const result=decide([evening,video],[draft,film],now);
  assert.deepEqual(result.actions.map(a=>a.row.key),[video.key,evening.key]);
- assert.equal(scheduledAssets(video,film)[0].video.id,'asset-video');
+ assert.equal(scheduledAssets(video,film)[0].video.url,'test-url');
 });

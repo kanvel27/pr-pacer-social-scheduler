@@ -4,7 +4,7 @@ on:
     branches: [main]
     paths: ['plan.json', '.github/workflows/refill.yml']
   schedule:
-    - cron: '17 13,19 * * *'
+    - cron: '17 1,13,19 * * *'
   workflow_dispatch:
 permissions:
   contents: read
