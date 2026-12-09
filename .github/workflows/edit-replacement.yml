@@ -1,0 +1,19 @@
+name: Replace six approved January TikTok films
+on: workflow_dispatch
+permissions:
+  contents: read
+concurrency:
+  group: pr-pacer-buffer-refill
+  cancel-in-progress: false
+jobs:
+  replace:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Check existing slots and read back final video bytes
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: node sync-edits.mjs
