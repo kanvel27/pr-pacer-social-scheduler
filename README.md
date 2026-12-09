@@ -25,3 +25,7 @@ The owner-facing local receipt lives outside this public repository. This hosted
 ## Approved extension on November 29, 2026
 
 The owner approved two additional carousels: the seven-slide 3/4/5/6-day running split and six-slide seven-day-running post. Instagram is scheduled in Metricool on January 18 and19 at 10 AM Chicago. Their two TikTok drafts were created, read back and pinned in plan.json for those dates at 6 PM Chicago. They are handled by the same free hosted refill. The current plan has 72 entries (61 TikTok and11 Instagram); other Instagram dates are owned by Metricool. The final planned publication is January19, with delivery monitoring through January21. All16 scheduling safeguard tests pass. One-time preparation scripts were removed after verified draft creation.
+
+## December 8 video schedule
+
+The active plan includes 24 noon Central TikTok videos from December 10 through January 18. Each pairs with a separate 6 p.m. slideshow. The daily slideshow campaign ends January 19. The worker reads both formats from plan.json, fills up to ten free slots in chronological order, and preserves the media type and AI disclosure. The recurring job runs at 01:17, 13:17 and 19:17 UTC. In this winter campaign those times correspond to 7:17 p.m., 7:17 a.m. and 1:17 p.m. Central. The one-time preparation verified 24 video drafts. The queue ordering run verified four video promotions in Buffer, retaining the displaced carousels' IDs, media and planned times.
