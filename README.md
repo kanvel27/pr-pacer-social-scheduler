@@ -28,7 +28,7 @@ The owner approved two additional carousels: the seven-slide 3/4/5/6-day running
 
 ## December 8 video schedule
 
-The active plan includes 24 noon Central TikTok videos from December 10 through January 18. Each pairs with a separate 6 p.m. slideshow. The daily slideshow campaign ends January 19. The worker reads both formats from plan.json, fills up to ten free slots in chronological order, and preserves the media type and AI disclosure. The recurring job uses the batch schedule below. The one-time preparation verified 24 video drafts. The queue ordering run verified four video promotions in Buffer, retaining the displaced carousels' IDs, media and planned times.
+The initial batch paired 24 noon Central TikTok videos with separate 6 p.m. slideshows. On December 11 the owner put the 22 remaining videos on hold. Their media and drafts are retained for review. The two published records and the approved slideshows are still tracked. The hosted worker uses the current dated plan as its scheduling list. Restore a held video to the plan only after the owner approves the exact cut and its schedule.
 
 ## January extension
 
