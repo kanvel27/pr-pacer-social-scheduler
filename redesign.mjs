@@ -1,6 +1,6 @@
 import {readFile} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
-import {normalize,scheduledAssets} from './refill.mjs';
+import {sameOrderedMedia,normalize,scheduledAssets} from './refill.mjs';
 
 const plan=JSON.parse(await readFile(new URL('./plan.json',import.meta.url),'utf8'));
 
@@ -32,6 +32,17 @@ for(let page=0;page<10;page++){
   if(page===9)throw Error('Incomplete read.');
 }
 
+const mediaDigests = new Map();
+ async function mediaDigest(url) {
+  if (!mediaDigests.has(url)) {
+   const response = await fetch(url, {signal: AbortSignal.timeout(30000)});
+   if (!response.ok) throw Error('Media HTTP ' + response.status);
+   const bytes = Buffer.from(await response.arrayBuffer());
+   mediaDigests.set(url, createHash('sha256').update(bytes).digest('hex'));
+  }
+  return mediaDigests.get(url);
+ }
+
 const changes=JSON.parse(await readFile(new URL('./target.json',import.meta.url),'utf8'));
 const pool=plan.posts.concat(plan.designHold);
 const ids=new Set(),jobs=[];
@@ -39,9 +50,10 @@ if(changes.length!==58||plan.designHold.length!==40)throw Error('Check plan size
 const matches=(p,r,s)=>p&&p.channelId===r.channelId&&p.id===r.postId&&['draft','scheduled'].includes(p.status)&&normalize(p.text)===normalize(r.caption)&&equal(sources(p),s)&&p.assets.length===r.slideCount&&(p.status==='draft'||Date.parse(p.dueAt)===Date.parse(r.dueAt));
 for(const item of changes){
  const r=pool.find(x=>x.postId===item.postId),p=all.find(x=>x.id===item.postId);
+ if(r&&p&&!equal(sources(p),r.expectedSources)&&!equal(sources(p),item.expectedSources)&&await sameOrderedMedia(r.expectedSources,sources(p),mediaDigest))r.expectedSources=sources(p);
  if(!r||!p||ids.has(r.postId)||r.mediaType==='video'||r.dueAt.slice(0,10)<'2026-12-16'||Date.parse(r.dueAt)<Date.now()+1800000||!(matches(p,r,r.expectedSources)||matches(p,r,item.expectedSources)))throw Error('Check state '+item.postId+' '+p?.status);
- if(item.expectedSources.length!==r.slideCount||item.altText.length!==r.slideCount||item.expectedSources.at(-1)!==r.expectedSources.at(-1))throw Error('Count or CTA');
- item.expectedSources.forEach((s,j)=>{if(s===r.expectedSources[j]&&(j===0||j===r.slideCount-1))return;if(s!=='https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/9e96df41c8a0db4cb6d2d273f71665e26f1b9497/media/race-dec16/'+r.dueAt.slice(0,10)+'/0'+(j+1)+'.jpg')throw Error('Unexpected asset');});
+ if(item.expectedSources.length!==r.slideCount||item.altText.length!==r.slideCount||item.expectedSources.at(-1)!==r.expectedSources.at(-1)&&item.expectedSources.at(-1)!=='https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/be19517fdfb6f71d79da425201ff819832a21f6c/media/january-extension/2027-01-20/slide-5.jpg')throw Error('Count or CTA');
+ item.expectedSources.forEach((s,j)=>{if(j===r.slideCount-1||j===0&&(s===r.expectedSources[j]||s==='https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/63f6c60ecd6ca6e77913c69e0ca913f266168e7a/media/editorial-dec04/'+r.dueAt.slice(0,10)+'/01.jpg'&&!plan.designHold.some(a=>a.postId===r.postId)))return;if(s!=='https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/9e96df41c8a0db4cb6d2d273f71665e26f1b9497/media/race-dec16/'+r.dueAt.slice(0,10)+'/0'+(j+1)+'.jpg')throw Error('Unexpected asset');});
  if(all.some(a=>a.id!==p.id&&a.channelId===p.channelId&&['scheduled','sending','sent','error','needs_approval'].includes(a.status)&&(normalize(a.text)===normalize(p.text)||Date.parse(a.dueAt)===Date.parse(r.dueAt))))throw Error('Check duplicate '+r.key);
  const draft=r.dueAt.slice(0,10)>(p.channelService==='instagram'?'2026-12-30':'2026-12-23');
  ids.add(r.postId);jobs.push({r,p,row:{...r,...item},draft,priority:draft&&p.status==='scheduled'?0:draft?2:1});
