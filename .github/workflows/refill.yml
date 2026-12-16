@@ -24,11 +24,6 @@ jobs:
           persist-credentials: false
       - name: Validate scheduling safeguards
         run: node --test refill.test.mjs
-      - name: Return only the rejected split covers to drafts
-        if: github.event_name == 'push'
-        env:
-          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
-        run: node design-hold.mjs
       - name: Schedule existing approved drafts within free queue limit
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
