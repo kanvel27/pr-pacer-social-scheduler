@@ -4,10 +4,20 @@ import {sameOrderedMedia,normalize,scheduledAssets} from './refill.mjs';
 
 const plan=JSON.parse(await readFile(new URL('./plan.json',import.meta.url),'utf8'));
 
+const began=Date.now();
 async function gql(query,variables={}){
   const response=await fetch('https://api.buffer.com',{method:'POST',headers:{Authorization:'Bearer '+process.env.BUFFER_API_KEY,'Content-Type':'application/json'},body:JSON.stringify({query,variables}),signal:AbortSignal.timeout(30000)});
+  if (response.status===429) {
+   const wait=Number(response.headers.get('retry-after')||65)
+   console.log('API cooldown',response.status,wait)
+   if(query.startsWith('query')&&wait>0&&wait<300&&Date.now()-began<350000){
+    await new Promise(done=>setTimeout(done,(wait+2)*1000))
+    return gql(query,variables)
+   }
+   throw Error('Rate limited; inspect state before continuing');
+  }
   const result=await response.json();
-  if(!response.ok||result.errors?.length)throw Error('Buffer rejected query. Check provider before retry.');
+  if(!response.ok||result.errors?.length)throw Error('Check readback. HTTP '+response.status+' '+result.errors?.[0]?.extensions?.code);
   return result.data;
 }
 const fields='id channelId channelService text status dueAt schedulingType assets { source } metadata { ... on TiktokPostMetadata { title isAiGenerated } ... on InstagramPostMetadata { type isAiGenerated } }';
@@ -23,7 +33,7 @@ for(const o of account.organizations){
   if(plan.posts.every(p=>cs.some(c=>c.id===p.channelId))){org=o;channels=cs;break;}
 }
 if(!org||channels.some(c=>c.name!=='prpacer'||c.isDisconnected||c.isQueuePaused))throw Error('Dedicated channels unavailable.');
-let all=[],after=null;
+async function loadPosts(){let all=[],after=null;
 for(let page=0;page<10;page++){
   const ps=(await gql('query($input:PostsInput!,$after:String){posts(input:$input,first:100,after:$after){edges{node{'+fields+'}}pageInfo{hasNextPage endCursor}}}',{input:{organizationId:org.id,filter:{channelIds:[...new Set(plan.posts.map(p=>p.channelId))]}},after})).posts;
   all.push(...ps.edges.map(e=>e.node));
@@ -31,6 +41,8 @@ for(let page=0;page<10;page++){
   after=ps.pageInfo.endCursor;
   if(page===9)throw Error('Incomplete read.');
 }
+return all;}
+const all=await loadPosts();
 
 const mediaDigests = new Map();
  async function mediaDigest(url) {
@@ -65,16 +77,20 @@ for(const c of channels){
 }
 console.log('Preflight complete',jobs.length);
 for(const {r,p,row,draft} of jobs.sort((a,b)=>a.priority-b.priority||Date.parse(a.r.dueAt)-Date.parse(b.r.dueAt))){
- const live=await post(p.id);
+ const live=p;
+ if (Date.now()-began>550000)throw Error('Snapshot expired');
  if(!matches(live,r,sources(p))||live.status!==p.status||!equal(live.metadata,p.metadata))throw Error('Changed since read '+r.key);
  const desired=draft?'draft':'scheduled';
  if(!(matches(live,row,row.expectedSources)&&live.status===desired)){
  const metadata=live.channelService==='instagram'?{instagram:{type:'post',shouldShareToFeed:true,isAiGenerated:live.metadata.isAiGenerated}}:{tiktok:{title:live.metadata.title,isAiGenerated:live.metadata.isAiGenerated}};
  const input={id:live.id,text:live.text,assets:scheduledAssets(row,{assets:row.expectedSources.map(source=>({source}))}),metadata,mode:'customScheduled',dueAt:row.dueAt,schedulingType:'automatic',saveToDraft:draft};
- const response=await gql('mutation($input:EditPostInput!){editPost(input:$input){... on PostActionSuccess{post{id}}... on MutationError{message}}}',{input});
- if(response.editPost.post?.id!==p.id)throw Error(row.key+' rejected '+response.editPost.message);
+ const response=await gql('mutation($input:EditPostInput!){editPost(input:$input){... on PostActionSuccess{post{'+fields+'}}... on MutationError{message}}}',{input});
+ if(!matches(response.editPost.post,row,row.expectedSources)||response.editPost.post?.status!==desired||response.editPost.post?.id!==p.id)throw Error(row.key+' rejected '+response.editPost.message);
  }
- const read=await post(p.id);
+ }
+ const refreshed=await loadPosts();
+ for(const {p,row,r,draft} of jobs){
+ const read=refreshed.find(a=>a.id===p.id),desired=draft?'draft':'scheduled';
  if(!matches(read,row,row.expectedSources)||read.status!==desired||read.metadata.isAiGenerated!==p.metadata.isAiGenerated||(!draft&&read.schedulingType!=='automatic'))throw Error('Verify '+r.key+' '+read.status+' '+read.schedulingType);
  console.log('Verified',read.id,r.key,desired,r.dueAt,read.assets.length);
 }
