@@ -34,6 +34,6 @@ The initial batch paired 24 noon Central TikTok videos with separate 6 p.m. slid
 
 Six additional TikTok-only videos at noon are paired with five-slide carousels on TikTok and Instagram at 6 p.m. Central on January 20, 22, 24, 26, 28 and 30, 2027. All previous post IDs and dates are preserved. The hosted job batches refills every 72 hours at 7:17 a.m. Central, starting December 12 after the December 9 seed and continuing through the final February 1 check. The explicit monthly dates preserve spacing at the year boundary. Extend the trigger dates if the approved campaign is extended. Manual recovery and plan-change runs remain available.
 
-## December 16 design hold
+## December 16 carousel replacement
 
-The 40 Buffer carousels in `designHold` are draft-only. Never promote these split layouts. Another 13 matching Instagram placements are drafts in Metricool. The other carousel covers and separately approved videos keep their own dates. The December 8 video hold still applies.
+All 58 future Buffer carousel records were checked in place against the replacement artwork before returning them to the dated list. Metricool manages the other 23 Instagram posts. Retire the former split covers and all divided interior slides. Use full-frame editorial compositions and credited real products, keeping the original topic. Never restore from a superseded plan. The December 8 video hold remains in effect.
