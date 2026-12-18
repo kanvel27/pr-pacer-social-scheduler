@@ -1,0 +1,23 @@
+name: PR Pacer wordmark verification
+on:
+  push:
+    branches: [main]
+    paths: ['wordmark.mjs', 'target.json', '.github/workflows/wordmark.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pr-pacer-buffer-refill
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 16
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Verify and replace in place
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: node wordmark.mjs
