@@ -65,3 +65,36 @@ for(const row of upcoming){
  const p=all.find(a=>a.id===row.postId)
  console.log('Status',row.key,p?.status,p?.assets.length,!!p&&equal(sources(p),row.expectedSources),p?.dueAt)
 }
+const root='https://raw.githubusercontent.com/kanvel27/pr-pacer-social-scheduler/'
+function updated(r){
+const d=r.dueAt.slice(0,10)
+return r.mediaType==='video'?[root+'f589f083ba634da00468771a356c75b10a4f1327/media/wordmark-dec17/videos/'+d+'.mp4']:r.expectedSources.map((_,i)=>root+'0ea3a5f4ab530a787258aaa0c32541a09824eb07/media/wordmark-dec17/'+(i===r.slideCount-1?'download.jpg':d+'/0'+(i+1)+'.jpg'))
+}
+if(upcoming.length!==62||new Set(upcoming.map(r=>r.postId)).size!==62||upcoming.some(r=>Date.parse(r.dueAt)<=Date.now()+1800000))throw Error('Unexpected date or ids');
+function check(p,r){
+ if(!p||!['scheduled','draft'].includes(p.status)||p.channelId!==r.channelId||normalize(p.text)!==normalize(r.caption)||p.assets.length!==r.slideCount||(p.status==='scheduled'&&(Date.parse(p.dueAt)!==Date.parse(r.dueAt)||p.schedulingType!=='automatic')))throw Error('Unexpected state '+r.key);
+}
+const jobs=[];
+for(const r of upcoming){
+ const p=all.find(a=>a.id===r.postId);check(p,r);
+ if(all.some(a=>a.id!==p.id&&a.channelId===p.channelId&&['scheduled','sending','sent','error','needs_approval'].includes(a.status)&&(normalize(a.text)===normalize(p.text)||Date.parse(a.dueAt)===Date.parse(r.dueAt))))throw Error('Duplicate '+r.key);
+ const next=updated(r)
+ if(!equal(sources(p),r.expectedSources)&&!equal(sources(p),next))throw Error('Unknown media '+r.key)
+ jobs.push({r,p,next})
+}
+for(const {r,p,next} of jobs.sort((a,b)=>Date.parse(a.r.dueAt)-Date.parse(b.r.dueAt))){
+ if(equal(sources(p),next))continue
+ if(Date.now()-began>590000)throw Error('Readback required')
+ const metadata=p.channelService==='instagram'?{instagram:{type:'post',shouldShareToFeed:true,isAiGenerated:p.metadata.isAiGenerated}}:{tiktok:{...(p.metadata.title?{title:p.metadata.title}:{}),isAiGenerated:p.metadata.isAiGenerated}};
+ const input={id:p.id,text:p.text,assets:scheduledAssets(r,{assets:next.map(source=>({source}))}),metadata,mode:'customScheduled',dueAt:r.dueAt,schedulingType:'automatic',saveToDraft:p.status==='draft'};
+ const resp=await gql('mutation($input:EditPostInput!){editPost(input:$input){... on PostActionSuccess{post{'+fields+'}}... on MutationError{message}}}',{input});
+ const read=resp.editPost.post;
+ if(!read||read.id!==p.id||read.status!==p.status||!equal(sources(read),next))throw Error('Check '+r.key+' '+(resp.editPost.message||'read back before retry'));
+ check(read,r);console.log('Replaced',r.key,p.id)
+}
+const after=await loadPosts();
+for(const {r,p,next} of jobs){
+ const read=after.find(a=>a.id===p.id);check(read,r)
+ if(read.status!==p.status||read.metadata.isAiGenerated!==p.metadata.isAiGenerated||!equal(sources(read),next))throw Error('Check final '+r.key)
+ console.log('Verified',r.key,read.id,read.status,r.dueAt)
+}
