@@ -37,3 +37,9 @@ Six additional TikTok-only videos at noon are paired with five-slide carousels o
 ## December 16 carousel replacement
 
 All 58 future Buffer carousel records were checked in place against the replacement artwork before returning them to the dated list. Metricool manages the other 23 Instagram posts. Retire the former split covers and all divided interior slides. Use full-frame editorial compositions and credited real products, keeping the original topic. Never restore from a superseded plan. The December 8 video hold remains in effect.
+
+### Publishing updates for December 17
+
+All future PR Pacer media must use the approved standalone PR Pacer wordmark at its original proportions. Verify the rendered media and its final frame before queueing. Instagram carousels use full-bleed 1080 × 1350 slides, including the download slide. Videos use full-frame 9:16. Preserve existing approval holds.
+
+Keep Instagram empty throughout December 18, 2026 in America/Chicago. The owner is posting the heart Reel manually. Do not backfill Instagram with the held Side Stitch Reel or caffeine carousel. Other channels retain their own dates.
